@@ -88,13 +88,12 @@ pub fn parse_connectors(xml: &str) -> Vec<Connector> {
         let uri = attr(tag, "uri").unwrap_or_default();
         let transport = uri.split("://").next().unwrap_or("").to_string();
         let port = uri
+            .split('?')
+            .next()
+            .unwrap_or("")
             .rsplit(':')
             .next()
-            .and_then(|p| {
-                p.trim_end_matches(|c: char| !c.is_ascii_digit())
-                    .parse()
-                    .ok()
-            })
+            .and_then(|p| p.parse().ok())
             .unwrap_or(0);
         out.push(Connector {
             name,
