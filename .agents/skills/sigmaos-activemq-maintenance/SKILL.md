@@ -1,6 +1,6 @@
 ---
 name: sigmaos-activemq-maintenance
-description: Maintain SigmaOS-activemq (system): This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activemq.
+description: "Maintain SigmaOS-activemq (system): This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activemq."
 ---
 
 # SigmaOS-activemq Maintenance & Parity Skill
