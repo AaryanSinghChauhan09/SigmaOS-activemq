@@ -4,7 +4,7 @@ This repository is currently a minimal no_std component identity scaffold. Its l
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-activemq`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
