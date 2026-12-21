@@ -7,6 +7,12 @@
 - **Provides:** `component`
 - **Depends on:** `SigmaOS-system`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-msg-queues`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-msg-queues. Repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Hardware and runtime integration
