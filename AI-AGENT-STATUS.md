@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-activemq
 - **Description:** This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activemq.
-- **Implementation:** Rust crate — 1 source file(s), ~199 LOC
+- **Implementation:** Rust — 2 source file(s), ~229 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
