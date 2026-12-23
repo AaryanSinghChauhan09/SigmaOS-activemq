@@ -4,6 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 description = "This repository is currently a minimal no_std component identity scaffold. Its library exposes a Component named SigmaOS-activemq."
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
